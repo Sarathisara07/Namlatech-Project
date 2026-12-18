@@ -2,6 +2,10 @@
 
 A full-stack Hotel Listing CRUD application built with React (Vite), Redux Toolkit, Node.js, Express, and MySQL (using SQL queries with `mysql2`).
 
+## Demo
+
+[Watch the demo video](<./DEMO VIDEO/Demo Video.mp4>)
+
 ## Features
 
 - **Hotel List Page**: Responsive card layout showing hotel image, title, price, and description snippet.
